@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "mirror-caustic",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/300",
+  "minHeightPx": 508,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "q": {
+      "type": "number",
+      "min": -85,
+      "max": 85,
+      "default": 40,
+      "step": 1
+    },
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 58,
+      "step": 1
+    },
+    "see": {
+      "type": "enum",
+      "values": [
+        "rays",
+        "roll",
+        "wave"
+      ],
+      "default": "rays"
+    }
+  },
+  "plates": [
+    {
+      "id": "his-mirror",
+      "label": {
+        "en": "The rays and the curve that they touch.",
+        "es-MX": "Los rayos y la curva que tocan."
+      },
+      "params": {},
+      "file": "plates/his-mirror.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-circle-rolls",
+      "label": {
+        "en": "The circle that draws the curve.",
+        "es-MX": "El círculo que dibuja la curva."
+      },
+      "params": {
+        "see": "roll",
+        "q": 38
+      },
+      "file": "plates/a-circle-rolls.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-wave-folds",
+      "label": {
+        "en": "The wave thrown back, with its folds.",
+        "es-MX": "La onda devuelta, con sus dobleces."
+      },
+      "params": {
+        "see": "wave"
+      },
+      "file": "plates/the-wave-folds.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Light falls from above into a round hollow mirror with its centre at D. The rays thrown back do not meet in one point, but all touch the yellow curve, which has a sharp end at E, half way between D and B. It can be seen in a cup under a lamp. A small circle that rolls on a circle about D draws the same curve. Its length from A to E is three quarters of the diameter.",
+      "es-MX": "La luz cae desde arriba en un espejo hueco y redondo con centro en D. Los rayos devueltos no se juntan en un punto, pero todos tocan la curva amarilla, que termina en punta en E, a la mitad entre D y B. Se ve en una taza bajo una lámpara. Un pequeño círculo que rueda sobre otro alrededor de D dibuja la misma curva. Su longitud de A a E es tres cuartos del diámetro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

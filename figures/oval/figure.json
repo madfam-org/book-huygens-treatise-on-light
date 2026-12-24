@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "oval",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/300",
+  "minHeightPx": 462,
+  "maxPayloadKb": 112,
+  "parameters": {
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 62,
+      "step": 1
+    },
+    "kind": {
+      "type": "enum",
+      "values": [
+        "near",
+        "ellipse",
+        "hyperbola",
+        "circle"
+      ],
+      "default": "near"
+    }
+  },
+  "plates": [
+    {
+      "id": "first-oval",
+      "label": {
+        "en": "From a point to a point: the first oval.",
+        "es-MX": "De un punto a otro: el primer óvalo."
+      },
+      "params": {},
+      "file": "plates/first-oval.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ellipse",
+      "label": {
+        "en": "From very far to a point: an ellipse.",
+        "es-MX": "De muy lejos a un punto: una elipse."
+      },
+      "params": {
+        "kind": "ellipse"
+      },
+      "file": "plates/ellipse.svg",
+      "format": "svg"
+    },
+    {
+      "id": "hyperbola",
+      "label": {
+        "en": "From a point, made parallel: a hyperbola.",
+        "es-MX": "De un punto, hecha paralela: una hipérbola."
+      },
+      "params": {
+        "kind": "hyperbola"
+      },
+      "file": "plates/hyperbola.svg",
+      "format": "svg"
+    },
+    {
+      "id": "circle",
+      "label": {
+        "en": "The case of the circle.",
+        "es-MX": "El caso del círculo."
+      },
+      "params": {
+        "kind": "circle"
+      },
+      "file": "plates/circle.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A surface of glass is shaped so that light from the point A comes together at the point B. Every ray, by the axis or by the edge, needs the same time, if a way in glass counts one and a half times. So the round wave from A becomes a round wave about B. For light from very far the curve is an ellipse; for light made parallel, a hyperbola; and in one case of light that is already closing in, a perfect circle.",
+      "es-MX": "Una superficie de vidrio tiene la forma justa para que la luz del punto A se reúna en el punto B. Cada rayo, por el eje o por el borde, necesita el mismo tiempo, si el camino en el vidrio cuenta una vez y media. Así la onda redonda que sale de A se vuelve una onda redonda alrededor de B. Para luz de muy lejos la curva es una elipse; para luz hecha paralela, una hipérbola; y en un caso de luz que ya se cierra, un círculo perfecto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

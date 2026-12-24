@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eclipse-late",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/268",
+  "minHeightPx": 383,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "k": {
+      "type": "number",
+      "min": 0,
+      "max": 7,
+      "default": 7,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "an-hour",
+      "label": {
+        "en": "If light took an hour to the Moon.",
+        "es-MX": "Si la luz tardara una hora hasta la Luna."
+      },
+      "params": {},
+      "file": "plates/an-hour.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ten-minutes",
+      "label": {
+        "en": "If it took ten minutes.",
+        "es-MX": "Si tardara diez minutos."
+      },
+      "params": {
+        "k": 4
+      },
+      "file": "plates/ten-minutes.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-minute",
+      "label": {
+        "en": "If it took one minute.",
+        "es-MX": "Si tardara un minuto."
+      },
+      "params": {
+        "k": 2
+      },
+      "file": "plates/a-minute.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The argument of Descartes, drawn to scale. The Earth is at B, the Moon 30 diameters of the Earth away at C, the Sun 12,000 diameters away on the other side. If light took an hour to the Moon, the Earth would be at E when the eclipse is seen, and the Moon would stand 30 degrees from the point G opposite the Sun; he says about 33, by a rule that is right for small angles. If light takes a minute it is 33 minutes of arc, and with ten seconds less than six.",
+      "es-MX": "El argumento de Descartes, dibujado a escala. La Tierra está en B, la Luna en C, a 30 diámetros de la Tierra, y el Sol al otro lado, a 12 000 diámetros. Si la luz tardara una hora hasta la Luna, la Tierra estaría en E cuando se viera el eclipse, y la Luna quedaría a 30 grados del punto G, opuesto al Sol; él dice unos 33, por una regla que vale para ángulos pequeños. Si tarda un minuto son 33 minutos de arco, y con diez segundos menos de seis."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

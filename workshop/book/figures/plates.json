@@ -1,0 +1,140 @@
+{
+ "eclipse-late": [
+  "an-hour",
+  "ten-minutes",
+  "a-minute"
+ ],
+ "jupiters-moon": [
+  "sixty-turns",
+  "nearest",
+  "farthest",
+  "measured-since"
+ ],
+ "row-of-spheres": [
+  "in-the-row",
+  "before",
+  "after",
+  "both-ends",
+  "a-heavier-one"
+ ],
+ "wave-from-waves": [
+  "nine",
+  "three",
+  "sixty-one",
+  "a-moment-after"
+ ],
+ "through-an-opening": [
+  "an-opening",
+  "a-wide-one",
+  "a-narrow-one"
+ ],
+ "reflexion": [
+  "whole",
+  "half-way",
+  "steeper"
+ ],
+ "refraction": [
+  "into-glass",
+  "it-arrives",
+  "half-way",
+  "into-water",
+  "out-of-glass"
+ ],
+ "no-way-out": [
+  "glass",
+  "steeper",
+  "just-before",
+  "water"
+ ],
+ "least-time": [
+  "the-true-way",
+  "the-straight-line",
+  "too-long-in-air"
+ ],
+ "bent-in-air": [
+  "a-tower",
+  "even-air",
+  "on-the-way"
+ ],
+ "sun-before-rising": [
+  "at-the-horizon",
+  "not-yet",
+  "risen"
+ ],
+ "crystal": [
+  "the-rhomb",
+  "the-principal-section",
+  "from-behind"
+ ],
+ "two-images": [
+  "perpendicular",
+  "equal-distances",
+  "goes-straight",
+  "leaning"
+ ],
+ "leaning-waves": [
+  "touching",
+  "stronger",
+  "round-waves"
+ ],
+ "spheroid-from-angles": [
+  "his-angles",
+  "no-turning",
+  "turned-more"
+ ],
+ "irregular-refraction": [
+  "from-the-left",
+  "straight-through",
+  "square",
+  "other-side"
+ ],
+ "sphere-and-spheroid": [
+  "front",
+  "along-the-axis",
+  "across-the-axis"
+ ],
+ "raised-letters": [
+  "the-principal-section",
+  "square-to-it",
+  "between"
+ ],
+ "other-cuts": [
+  "square-to-the-axis",
+  "the-natural-face",
+  "the-cut-nn",
+  "along-the-axis"
+ ],
+ "two-crystals": [
+  "aligned",
+  "between",
+  "uneven",
+  "crossed"
+ ],
+ "spheroid-pile": [
+  "his-spheroids",
+  "balls",
+  "as-measured"
+ ],
+ "oval": [
+  "first-oval",
+  "ellipse",
+  "hyperbola",
+  "circle"
+ ],
+ "second-side": [
+  "a-lens",
+  "flat",
+  "hollow"
+ ],
+ "folded-waves": [
+  "folding",
+  "coming-in",
+  "bent-inwards",
+  "through"
+ ],
+ "mirror-caustic": [
+  "his-mirror",
+  "a-circle-rolls",
+  "the-wave-folds"
+ ]
+}

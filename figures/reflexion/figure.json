@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "reflexion",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/300",
+  "minHeightPx": 462,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "i": {
+      "type": "number",
+      "min": 15,
+      "max": 70,
+      "default": 58,
+      "step": 1
+    },
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "whole",
+      "label": {
+        "en": "C has reached B, and the reflected wave is BN.",
+        "es-MX": "C ha llegado a B, y la onda reflejada es BN."
+      },
+      "params": {},
+      "file": "plates/whole.svg",
+      "format": "svg"
+    },
+    {
+      "id": "half-way",
+      "label": {
+        "en": "Half way: the wave is broken in two.",
+        "es-MX": "A la mitad: la onda está quebrada en dos."
+      },
+      "params": {
+        "t": 50
+      },
+      "file": "plates/half-way.svg",
+      "format": "svg"
+    },
+    {
+      "id": "steeper",
+      "label": {
+        "en": "A steeper ray.",
+        "es-MX": "Un rayo más empinado."
+      },
+      "params": {
+        "i": 30
+      },
+      "file": "plates/steeper.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A straight piece of a wave, AC, comes down upon a flat surface AB. A arrives first and C last. From each place of the surface a small round wave goes back up, larger the earlier it began. At the moment when C reaches B all of them touch one straight line, BN: the reflected wave. The rays, at right angles to the wave, make the same angle with the surface as before.",
+      "es-MX": "Un trozo recto de onda, AC, baja sobre una superficie plana AB. A llega primero y C al último. De cada lugar de la superficie sube una pequeña onda redonda, mayor cuanto antes empezó. En el momento en que C llega a B todas tocan una línea recta, BN: la onda reflejada. Los rayos, en ángulo recto con la onda, hacen con la superficie el mismo ángulo que antes."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

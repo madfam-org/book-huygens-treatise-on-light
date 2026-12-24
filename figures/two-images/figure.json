@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-images",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/316",
+  "minHeightPx": 478,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "i": {
+      "type": "number",
+      "min": -60,
+      "max": 60,
+      "default": 0,
+      "step": 0.3333333333333333
+    },
+    "rays": {
+      "type": "enum",
+      "values": [
+        "one",
+        "two"
+      ],
+      "default": "one"
+    }
+  },
+  "plates": [
+    {
+      "id": "perpendicular",
+      "label": {
+        "en": "A ray that falls square to the surface.",
+        "es-MX": "Un rayo que cae perpendicular a la superficie."
+      },
+      "params": {},
+      "file": "plates/perpendicular.svg",
+      "format": "svg"
+    },
+    {
+      "id": "equal-distances",
+      "label": {
+        "en": "Two rays that lean equally: they arrive equally far from M.",
+        "es-MX": "Dos rayos igual de inclinados: llegan a igual distancia de M."
+      },
+      "params": {
+        "rays": "two",
+        "i": 48
+      },
+      "file": "plates/equal-distances.svg",
+      "format": "svg"
+    },
+    {
+      "id": "goes-straight",
+      "label": {
+        "en": "The ray that the irregular refraction does not bend.",
+        "es-MX": "El rayo que la refracción irregular no quiebra."
+      },
+      "params": {
+        "i": -16.666666666666668
+      },
+      "file": "plates/goes-straight.svg",
+      "format": "svg"
+    },
+    {
+      "id": "leaning",
+      "label": {
+        "en": "A ray at 45 degrees.",
+        "es-MX": "Un rayo a 45 grados."
+      },
+      "params": {
+        "i": 45
+      },
+      "file": "plates/leaning.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A cut through the crystal along its principal section. A ray falls at K and divides. The regular ray, blue, is bent by the law of sines, 5 to 3. The irregular ray, red, turns aside by 6 degrees 40 minutes even when the ray falls square to the surface, and arrives at M. Rays that lean equally to the two sides arrive equally far from M. One ray, at 73 degrees 20 minutes from the surface, goes straight on in the irregular refraction.",
+      "es-MX": "Un corte del cristal por su sección principal. Un rayo cae en K y se divide. El rayo regular, azul, se quiebra según la ley de los senos, 5 a 3. El irregular, rojo, se desvía 6 grados 40 minutos aunque el rayo caiga perpendicular a la superficie, y llega a M. Los rayos que se inclinan igual hacia los dos lados llegan a igual distancia de M. Un rayo, a 73 grados 20 minutos de la superficie, sigue derecho en la refracción irregular."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

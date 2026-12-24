@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-crystals",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/336",
+  "minHeightPx": 453,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "q": {
+      "type": "number",
+      "min": 0,
+      "max": 180,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "aligned",
+      "label": {
+        "en": "Principal sections in one plane: two rays.",
+        "es-MX": "Secciones principales en un plano: dos rayos."
+      },
+      "params": {},
+      "file": "plates/aligned.svg",
+      "format": "svg"
+    },
+    {
+      "id": "between",
+      "label": {
+        "en": "Turned by 45 degrees: four rays of equal brightness.",
+        "es-MX": "Girado 45 grados: cuatro rayos de igual brillo."
+      },
+      "params": {
+        "q": 45
+      },
+      "file": "plates/between.svg",
+      "format": "svg"
+    },
+    {
+      "id": "uneven",
+      "label": {
+        "en": "Turned by 20 degrees: two bright and two weak.",
+        "es-MX": "Girado 20 grados: dos brillantes y dos débiles."
+      },
+      "params": {
+        "q": 20
+      },
+      "file": "plates/uneven.svg",
+      "format": "svg"
+    },
+    {
+      "id": "crossed",
+      "label": {
+        "en": "Crossed: the rays change their parts.",
+        "es-MX": "Cruzados: los rayos cambian de papel."
+      },
+      "params": {
+        "q": 90
+      },
+      "file": "plates/crossed.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A ray falls on two pieces of the crystal, one above the other. The first divides it in two. If the principal sections lie in one plane, the second does not divide them again; if they cross at right angles the two rays change their parts; between, there are four rays, some bright and some weak. The brightness follows the rule that Malus found in 1809. The pieces are drawn as plain blocks, and the turning aside about three times too large.",
+      "es-MX": "Un rayo cae sobre dos trozos del cristal, uno encima del otro. El primero lo divide en dos. Si las secciones principales están en un mismo plano, el segundo no los vuelve a dividir; si se cruzan en ángulo recto, los dos rayos cambian de papel; entre ambas posiciones hay cuatro rayos, unos brillantes y otros débiles. El brillo sigue la regla que Malus halló en 1809. Los trozos se dibujan como simples bloques, y el desvío unas tres veces mayor."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

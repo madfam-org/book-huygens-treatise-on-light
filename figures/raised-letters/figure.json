@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "raised-letters",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/320",
+  "minHeightPx": 436,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "f": {
+      "type": "number",
+      "min": 0,
+      "max": 90,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-principal-section",
+      "label": {
+        "en": "The eyes in the line EF.",
+        "es-MX": "Los ojos en la línea EF."
+      },
+      "params": {},
+      "file": "plates/the-principal-section.svg",
+      "format": "svg"
+    },
+    {
+      "id": "square-to-it",
+      "label": {
+        "en": "The eyes square to EF.",
+        "es-MX": "Los ojos perpendiculares a EF."
+      },
+      "params": {
+        "f": 90
+      },
+      "file": "plates/square-to-it.svg",
+      "format": "svg"
+    },
+    {
+      "id": "between",
+      "label": {
+        "en": "Between the two.",
+        "es-MX": "Entre los dos."
+      },
+      "params": {
+        "f": 45
+      },
+      "file": "plates/between.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A letter lies under the crystal and two eyes look down at it. Both images are raised, the regular one, blue, by two fifths of the thickness. The irregular one, red, lies lower. When the eyes stand in the line EF, which halves the blunt angles of the face, it is raised by 37 hundredths; when they turn to stand square to that line it sinks to 29. The regular image keeps its height all round.",
+      "es-MX": "Una letra está debajo del cristal y dos ojos la miran desde arriba. Las dos imágenes aparecen levantadas; la regular, azul, dos quintos del espesor. La irregular, roja, queda más abajo. Si los ojos están en la línea EF, que parte los ángulos obtusos de la cara, sube 37 centésimas; al girar hasta quedar perpendiculares a esa línea baja a 29. La imagen regular conserva su altura en todo el giro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

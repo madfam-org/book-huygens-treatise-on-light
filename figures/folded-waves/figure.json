@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "folded-waves",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/300",
+  "minHeightPx": 416,
+  "maxPayloadKb": 96,
+  "parameters": {
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 53,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "folding",
+      "label": {
+        "en": "The wave has folded.",
+        "es-MX": "La onda se ha doblado."
+      },
+      "params": {},
+      "file": "plates/folding.svg",
+      "format": "svg"
+    },
+    {
+      "id": "coming-in",
+      "label": {
+        "en": "The middle of the wave has entered.",
+        "es-MX": "El centro de la onda ya entró."
+      },
+      "params": {
+        "t": 9
+      },
+      "file": "plates/coming-in.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bent-inwards",
+      "label": {
+        "en": "Hollow, inside the glass.",
+        "es-MX": "Hueca, dentro del vidrio."
+      },
+      "params": {
+        "t": 25
+      },
+      "file": "plates/bent-inwards.svg",
+      "format": "svg"
+    },
+    {
+      "id": "through",
+      "label": {
+        "en": "After the last crossing.",
+        "es-MX": "Después del último cruce."
+      },
+      "params": {
+        "t": 100
+      },
+      "file": "plates/through.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Parallel light falls on a round surface AE of glass with its centre at X. The rays, red, do not meet in one point: each crosses its neighbour somewhere on the yellow curve NC. The blue wave is flat at first, then hollow, and then it folds: from the edge inwards its pieces pass through the curve, and the folds run along it until they come to C. After that the wave is whole again and spreads.",
+      "es-MX": "Luz paralela cae sobre una superficie redonda AE de vidrio con centro en X. Los rayos, rojos, no se juntan en un punto: cada uno cruza a su vecino en algún lugar de la curva amarilla NC. La onda azul primero es plana, luego hueca, y después se dobla: desde el borde hacia dentro sus partes atraviesan la curva, y los dobleces corren por ella hasta llegar a C. Después la onda vuelve a ser entera y se extiende."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

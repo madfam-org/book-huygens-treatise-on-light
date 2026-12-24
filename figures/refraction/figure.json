@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "refraction",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/324",
+  "minHeightPx": 578,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "i": {
+      "type": "number",
+      "min": 0,
+      "max": 80,
+      "default": 60,
+      "step": 1
+    },
+    "j": {
+      "type": "number",
+      "min": 0,
+      "max": 41,
+      "default": 35,
+      "step": 1
+    },
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    },
+    "to": {
+      "type": "enum",
+      "values": [
+        "glass",
+        "water",
+        "out",
+        "up"
+      ],
+      "default": "glass"
+    }
+  },
+  "plates": [
+    {
+      "id": "into-glass",
+      "label": {
+        "en": "Into glass.",
+        "es-MX": "Hacia el vidrio."
+      },
+      "params": {},
+      "file": "plates/into-glass.svg",
+      "format": "svg"
+    },
+    {
+      "id": "it-arrives",
+      "label": {
+        "en": "The wave has touched the glass at A.",
+        "es-MX": "La onda ha tocado el vidrio en A."
+      },
+      "params": {
+        "t": 0
+      },
+      "file": "plates/it-arrives.svg",
+      "format": "svg"
+    },
+    {
+      "id": "half-way",
+      "label": {
+        "en": "Half of the wave is in the glass.",
+        "es-MX": "La mitad de la onda está en el vidrio."
+      },
+      "params": {
+        "t": 50
+      },
+      "file": "plates/half-way.svg",
+      "format": "svg"
+    },
+    {
+      "id": "into-water",
+      "label": {
+        "en": "Into water.",
+        "es-MX": "Hacia el agua."
+      },
+      "params": {
+        "to": "water"
+      },
+      "file": "plates/into-water.svg",
+      "format": "svg"
+    },
+    {
+      "id": "out-of-glass",
+      "label": {
+        "en": "Out of glass: the ray turns away from the perpendicular.",
+        "es-MX": "Al salir del vidrio, el rayo se aleja de la perpendicular."
+      },
+      "params": {
+        "to": "out"
+      },
+      "file": "plates/out-of-glass.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A straight piece of a wave, AC, comes down through air upon glass. A enters first and C last. In glass light goes two thirds as far in the same time, so while C goes to B, a small wave from A reaches only N. All the small waves touch the line BN: the wave has turned, and the ray AN, square to it, stands nearer the perpendicular. The sines of the two angles are as the two speeds, 3 to 2.",
+      "es-MX": "Un trozo recto de onda, AC, baja por el aire sobre un vidrio. A entra primero y C al último. En el vidrio la luz recorre dos tercios en el mismo tiempo, así que mientras C llega a B, la pequeña onda de A alcanza sólo N. Todas tocan la línea BN: la onda ha girado, y el rayo AN, perpendicular a ella, queda más cerca de la vertical. Los senos de los dos ángulos son como las dos velocidades, 3 a 2."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

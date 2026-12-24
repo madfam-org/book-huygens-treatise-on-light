@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "through-an-opening",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/336",
+  "minHeightPx": 453,
+  "maxPayloadKb": 96,
+  "parameters": {
+    "w": {
+      "type": "number",
+      "min": 6,
+      "max": 30,
+      "default": 18,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "an-opening",
+      "label": {
+        "en": "An opening of 36 degrees.",
+        "es-MX": "Una abertura de 36 grados."
+      },
+      "params": {},
+      "file": "plates/an-opening.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-wide-one",
+      "label": {
+        "en": "A wider one.",
+        "es-MX": "Una más ancha."
+      },
+      "params": {
+        "w": 30
+      },
+      "file": "plates/a-wide-one.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-narrow-one",
+      "label": {
+        "en": "A narrow one: at this scale the edge is no longer sharp.",
+        "es-MX": "Una estrecha: a esta escala el borde ya no es nítido."
+      },
+      "params": {
+        "w": 7
+      },
+      "file": "plates/a-narrow-one.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Light from A passes an opening BG between two dark bodies. From every point of the opening small waves go out to all sides. Counted by computer, those that reach the arc CE between the straight lines from A arrive nearly all at one moment; outside those lines they arrive one after another, and the count falls quickly. So the light keeps to the straight lines.",
+      "es-MX": "La luz de A pasa por una abertura BG entre dos cuerpos oscuros. De cada punto de la abertura salen pequeñas ondas hacia todos lados. Contadas, las que llegan al arco CE, entre las líneas rectas que salen de A, llegan casi todas en un mismo momento; fuera de esas líneas llegan una tras otra, y la cuenta baja pronto. Por eso la luz se queda entre las líneas rectas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

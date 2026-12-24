@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "second-side",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/254",
+  "minHeightPx": 461,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "c": {
+      "type": "number",
+      "min": -50,
+      "max": 130,
+      "default": 90,
+      "step": 1
+    },
+    "w": {
+      "type": "number",
+      "min": 24,
+      "max": 64,
+      "default": 46,
+      "step": 1
+    },
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 70,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "a-lens",
+      "label": {
+        "en": "The first side bulging.",
+        "es-MX": "El primer lado abultado."
+      },
+      "params": {},
+      "file": "plates/a-lens.svg",
+      "format": "svg"
+    },
+    {
+      "id": "flat",
+      "label": {
+        "en": "The first side flat.",
+        "es-MX": "El primer lado plano."
+      },
+      "params": {
+        "c": 0
+      },
+      "file": "plates/flat.svg",
+      "format": "svg"
+    },
+    {
+      "id": "hollow",
+      "label": {
+        "en": "The first side hollow.",
+        "es-MX": "El primer lado hueco."
+      },
+      "params": {
+        "c": -45,
+        "w": 34
+      },
+      "file": "plates/hollow.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A lens whose first side AK is given: round, flat or hollow. The second side, the heavy curve BK, is computed as he says. For each ray from L its way inside the glass is found by the law of sines, and it is followed just so far that the whole time to F comes out the same as along the axis. All the points found in this way make the curve, and every ray meets at F.",
+      "es-MX": "Una lente cuyo primer lado AK está dado: redondo, plano o hueco. El segundo lado, la curva gruesa BK, se calcula como él dice. Para cada rayo de L se halla su camino en el vidrio por la ley de los senos, y se sigue justo hasta que el tiempo total a F sea igual que por el eje. Los puntos así hallados forman la curva, y todos los rayos se reúnen en F."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

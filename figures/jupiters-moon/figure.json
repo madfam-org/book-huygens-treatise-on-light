@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "jupiters-moon",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/356",
+  "minHeightPx": 519,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "n": {
+      "type": "number",
+      "min": 0,
+      "max": 112,
+      "default": 60,
+      "step": 1
+    },
+    "cross": {
+      "type": "enum",
+      "values": [
+        "22",
+        "16"
+      ],
+      "default": "22"
+    }
+  },
+  "plates": [
+    {
+      "id": "sixty-turns",
+      "label": {
+        "en": "After sixty turns of the moon.",
+        "es-MX": "Después de sesenta vueltas de la luna."
+      },
+      "params": {},
+      "file": "plates/sixty-turns.svg",
+      "format": "svg"
+    },
+    {
+      "id": "nearest",
+      "label": {
+        "en": "The Earth at its nearest to Jupiter.",
+        "es-MX": "La Tierra en su punto más cercano a Júpiter."
+      },
+      "params": {
+        "n": 0
+      },
+      "file": "plates/nearest.svg",
+      "format": "svg"
+    },
+    {
+      "id": "farthest",
+      "label": {
+        "en": "At its farthest: 22 minutes late.",
+        "es-MX": "En el más lejano: 22 minutos de retraso."
+      },
+      "params": {
+        "n": 112
+      },
+      "file": "plates/farthest.svg",
+      "format": "svg"
+    },
+    {
+      "id": "measured-since",
+      "label": {
+        "en": "At its farthest, with the time measured since.",
+        "es-MX": "En el más lejano, con el tiempo medido después."
+      },
+      "params": {
+        "n": 112,
+        "cross": "16"
+      },
+      "file": "plates/measured-since.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Above, the path of the Earth about the Sun, and Jupiter with its first moon, which goes round in 42 and a half hours. Below, how many minutes later than expected the moon is seen to come out of the shadow. The delay grows while the Earth goes away and reaches 22 minutes when it is farthest; measured since, 16 minutes 38 seconds.",
+      "es-MX": "Arriba, la órbita de la Tierra alrededor del Sol, y Júpiter con su primera luna, que da la vuelta en 42 horas y media. Abajo, cuántos minutos después de lo esperado se la ve salir de la sombra. El retraso crece mientras la Tierra se aleja y llega a 22 minutos en el punto más lejano; medido después, 16 minutos y 38 segundos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

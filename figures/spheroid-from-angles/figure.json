@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "spheroid-from-angles",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/318",
+  "minHeightPx": 480,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "b": {
+      "type": "number",
+      "min": 35,
+      "max": 55,
+      "default": 45.333333333333336,
+      "step": 0.16666666666666666
+    },
+    "l": {
+      "type": "number",
+      "min": 0,
+      "max": 12,
+      "default": 6.666666666666667,
+      "step": 0.16666666666666666
+    }
+  },
+  "plates": [
+    {
+      "id": "his-angles",
+      "label": {
+        "en": "His two angles, and his three lengths.",
+        "es-MX": "Sus dos ángulos y sus tres longitudes."
+      },
+      "params": {},
+      "file": "plates/his-angles.svg",
+      "format": "svg"
+    },
+    {
+      "id": "no-turning",
+      "label": {
+        "en": "A square ray not turned aside: the wave is round.",
+        "es-MX": "Un rayo perpendicular sin desvío: la onda es redonda."
+      },
+      "params": {
+        "l": 0
+      },
+      "file": "plates/no-turning.svg",
+      "format": "svg"
+    },
+    {
+      "id": "turned-more",
+      "label": {
+        "en": "Turned aside by 12 degrees.",
+        "es-MX": "Desviado 12 grados."
+      },
+      "params": {
+        "l": 12
+      },
+      "file": "plates/turned-more.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The flattened wave cut through its axis CS. Two angles are known: the axis makes 45 degrees 20 minutes with the face CG, and a square ray is turned aside by 6 degrees 40 minutes, along CM. There the wave must be level, because the wave that fell was level. That fixes the whole ellipse: if CM is 100,000, the half-diameters are 93,410 along the axis and 105,032 across it, as he found.",
+      "es-MX": "La onda aplanada, cortada por su eje CS. Se conocen dos ángulos: el eje forma 45 grados 20 minutos con la cara CG, y un rayo perpendicular se desvía 6 grados 40 minutos, según CM. Allí la onda debe estar a nivel, porque la onda que cayó lo estaba. Eso fija toda la elipse: si CM es 100 000, los semidiámetros son 93 410 en el eje y 105 032 a través de él, como él halló."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

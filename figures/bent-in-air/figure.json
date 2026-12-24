@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bent-in-air",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/300",
+  "minHeightPx": 462,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "g": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 60,
+      "step": 1
+    },
+    "t": {
+      "type": "number",
+      "min": 5,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "a-tower",
+      "label": {
+        "en": "A light on a tower, seen higher than it is.",
+        "es-MX": "Una luz en una torre, vista más alta de lo que está."
+      },
+      "params": {},
+      "file": "plates/a-tower.svg",
+      "format": "svg"
+    },
+    {
+      "id": "even-air",
+      "label": {
+        "en": "Air alike everywhere: the ray is straight.",
+        "es-MX": "Aire igual en todas partes: el rayo es recto."
+      },
+      "params": {
+        "g": 0
+      },
+      "file": "plates/even-air.svg",
+      "format": "svg"
+    },
+    {
+      "id": "on-the-way",
+      "label": {
+        "en": "The waves on their way, in air that changes more.",
+        "es-MX": "Las ondas en camino, en un aire que cambia más."
+      },
+      "params": {
+        "g": 100,
+        "t": 60
+      },
+      "file": "plates/on-the-way.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A light at A, on a tower, is seen from B. In the thinner air above light goes faster, so the waves are stretched upwards and lean over when they reach the eye. The eye judges by the direction square to the wave, and sees the light in the line BD, higher than it is. The ray itself is bent. In the drawing the difference of speed is several hundred times too large.",
+      "es-MX": "Una luz en A, sobre una torre, se mira desde B. En el aire más delgado de arriba la luz va más aprisa, así que las ondas se estiran hacia arriba y llegan inclinadas al ojo. El ojo juzga por la dirección perpendicular a la onda y ve la luz en la línea BD, más alta de lo que está. El rayo mismo va curvado. En el dibujo la diferencia de velocidad es cientos de veces mayor que la real."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

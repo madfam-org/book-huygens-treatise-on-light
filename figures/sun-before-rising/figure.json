@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "sun-before-rising",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/300",
+  "minHeightPx": 416,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "a": {
+      "type": "number",
+      "min": -1.2,
+      "max": 2,
+      "default": -0.4,
+      "step": 0.1
+    }
+  },
+  "plates": [
+    {
+      "id": "at-the-horizon",
+      "label": {
+        "en": "The Sun is truly below the horizon.",
+        "es-MX": "El Sol está en realidad bajo el horizonte."
+      },
+      "params": {},
+      "file": "plates/at-the-horizon.svg",
+      "format": "svg"
+    },
+    {
+      "id": "not-yet",
+      "label": {
+        "en": "Not to be seen yet.",
+        "es-MX": "Todavía no se ve."
+      },
+      "params": {
+        "a": -1.1
+      },
+      "file": "plates/not-yet.svg",
+      "format": "svg"
+    },
+    {
+      "id": "risen",
+      "label": {
+        "en": "Risen: the difference grows smaller.",
+        "es-MX": "Ya salió: la diferencia disminuye."
+      },
+      "params": {
+        "a": 1.5
+      },
+      "file": "plates/risen.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left his drawing: the Earth, the air about it, the eye at A. Light goes faster in the upper air, the wave CA leans, and the Sun, which stands in the line AE, is seen in the line AF. At the right the horizon to scale. The dashed circle is where the Sun stands; the yellow one is where it is seen, about half a degree higher and a little flattened. So it is seen whole when it has not yet risen.",
+      "es-MX": "A la izquierda, su dibujo: la Tierra, el aire a su alrededor, el ojo en A. La luz va más aprisa en el aire alto, la onda CA se inclina, y el Sol, que está en la línea AE, se ve en la línea AF. A la derecha, el horizonte a escala. El círculo punteado es donde está el Sol; el amarillo, donde se ve: medio grado más alto y algo aplanado. Por eso se le ve cuando aún no ha salido."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

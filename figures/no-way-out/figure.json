@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "no-way-out",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/320",
+  "minHeightPx": 482,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "q": {
+      "type": "number",
+      "min": 15,
+      "max": 89,
+      "default": 40,
+      "step": 1
+    },
+    "body": {
+      "type": "enum",
+      "values": [
+        "glass",
+        "water"
+      ],
+      "default": "glass"
+    }
+  },
+  "plates": [
+    {
+      "id": "glass",
+      "label": {
+        "en": "Too far down: no ray leaves the glass.",
+        "es-MX": "Demasiado inclinado: ningún rayo sale del vidrio."
+      },
+      "params": {},
+      "file": "plates/glass.svg",
+      "format": "svg"
+    },
+    {
+      "id": "steeper",
+      "label": {
+        "en": "Steeper: a ray goes out.",
+        "es-MX": "Más empinado: sale un rayo."
+      },
+      "params": {
+        "q": 65
+      },
+      "file": "plates/steeper.svg",
+      "format": "svg"
+    },
+    {
+      "id": "just-before",
+      "label": {
+        "en": "Just before the limit: the ray skims along the surface.",
+        "es-MX": "Justo antes del límite: el rayo casi roza la superficie."
+      },
+      "params": {
+        "q": 49
+      },
+      "file": "plates/just-before.svg",
+      "format": "svg"
+    },
+    {
+      "id": "water",
+      "label": {
+        "en": "In water the limit is 41 degrees 24 minutes.",
+        "es-MX": "En el agua el límite es de 41 grados 24 minutos."
+      },
+      "params": {
+        "body": "water",
+        "q": 45
+      },
+      "file": "plates/water.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Light comes from D inside glass to the surface at A. In the air the small waves go one and a half times as far as in the glass. While the way AN is shorter than AB, a line from B touches them all and a ray goes out. When the ray leans more, below 48 degrees 11 minutes from the surface, the small waves reach beyond B, no line touches them all, and all the light is thrown back.",
+      "es-MX": "La luz va de D, dentro del vidrio, a la superficie en A. En el aire las pequeñas ondas avanzan vez y media lo que en el vidrio. Mientras el camino AN es más corto que AB, una línea desde B las toca todas y sale un rayo. Si el rayo se inclina más, a menos de 48 grados 11 minutos de la superficie, las ondas pequeñas pasan más allá de B, ninguna línea las toca todas, y toda la luz se devuelve."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

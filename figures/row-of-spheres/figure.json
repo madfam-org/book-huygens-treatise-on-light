@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "row-of-spheres",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/190",
+  "minHeightPx": 350,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 45,
+      "step": 1
+    },
+    "way": {
+      "type": "enum",
+      "values": [
+        "one",
+        "both",
+        "heavy"
+      ],
+      "default": "one"
+    }
+  },
+  "plates": [
+    {
+      "id": "in-the-row",
+      "label": {
+        "en": "The blow is in the row.",
+        "es-MX": "El golpe va por la fila."
+      },
+      "params": {},
+      "file": "plates/in-the-row.svg",
+      "format": "svg"
+    },
+    {
+      "id": "before",
+      "label": {
+        "en": "Before the blow.",
+        "es-MX": "Antes del golpe."
+      },
+      "params": {
+        "t": 0
+      },
+      "file": "plates/before.svg",
+      "format": "svg"
+    },
+    {
+      "id": "after",
+      "label": {
+        "en": "The last sphere has left.",
+        "es-MX": "La última esfera ha salido."
+      },
+      "params": {
+        "t": 100
+      },
+      "file": "plates/after.svg",
+      "format": "svg"
+    },
+    {
+      "id": "both-ends",
+      "label": {
+        "en": "Struck from both ends: both rebound.",
+        "es-MX": "Golpes por los dos extremos: ambas rebotan."
+      },
+      "params": {
+        "way": "both",
+        "t": 100
+      },
+      "file": "plates/both-ends.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-heavier-one",
+      "label": {
+        "en": "One sphere of the row is heavier: part of the blow comes back.",
+        "es-MX": "Una esfera de la fila pesa más: parte del golpe regresa."
+      },
+      "params": {
+        "way": "heavy",
+        "t": 100
+      },
+      "file": "plates/a-heavier-one.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A row of seven equal hard spheres. When one strikes the first, the blow passes from each to the next, and the last leaves with the speed of the one that struck, while the others rest. When two strike from both ends, both rebound and the row stays, though the movement has gone through it twice. When one of the row is heavier, part of the blow comes back.",
+      "es-MX": "Una fila de siete esferas duras e iguales. Cuando otra golpea la primera, el golpe pasa de cada una a la siguiente, y la última sale con la velocidad de la que golpeó, mientras las demás reposan. Si dos golpean por los extremos, ambas rebotan y la fila se queda, aunque el movimiento la atravesó dos veces. Si una de la fila pesa más, parte del golpe regresa."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

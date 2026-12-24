@@ -1,0 +1,55 @@
+[
+  {
+    "id": "huygens-1912",
+    "type": "book",
+    "title": "Treatise on Light",
+    "author": [
+      {
+        "family": "Huygens",
+        "given": "Christiaan"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Thompson",
+        "given": "Silvanus P."
+      }
+    ],
+    "publisher": "Macmillan and Co.",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1912
+        ]
+      ]
+    }
+  },
+  {
+    "id": "huygens-1690",
+    "type": "book",
+    "title": "Traité de la lumière",
+    "author": [
+      {
+        "family": "Huygens",
+        "given": "Christiaan"
+      }
+    ],
+    "publisher": "Pierre van der Aa",
+    "publisher-place": "Leiden",
+    "issued": {
+      "date-parts": [
+        [
+          1690
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gutenberg-14725",
+    "type": "webpage",
+    "title": "Treatise on Light (transcription no. 14725)",
+    "publisher": "Project Gutenberg",
+    "URL": "https://www.gutenberg.org/ebooks/14725"
+  }
+]

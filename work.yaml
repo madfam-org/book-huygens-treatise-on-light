@@ -1,0 +1,22 @@
+slug: treatise-on-light
+title: Treatise on Light
+subtitle: "In which are explained the causes of that which occurs in reflexion and in refraction, and particularly in the strange refraction of Iceland crystal"
+primaryLocale: en
+locales: [en]
+contributors:
+  - { name: Christiaan Huygens, role: author }
+  - { name: Silvanus P. Thompson, role: translator }
+contents:
+  - hu-001
+  - hu-002
+  - hp-001
+  - hp-002
+  - hc-010
+  - hc-020
+  - hc-030
+  - hg-001
+  - hc-040
+  - hc-050
+  - hg-002
+  - hc-060
+  - hg-003

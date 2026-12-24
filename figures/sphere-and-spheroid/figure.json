@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "sphere-and-spheroid",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/352",
+  "minHeightPx": 469,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "d": {
+      "type": "number",
+      "min": 0,
+      "max": 90,
+      "default": 50,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "front",
+      "label": {
+        "en": "Both waves, and a ray at 50 degrees from the axis.",
+        "es-MX": "Las dos ondas, y un rayo a 50 grados del eje."
+      },
+      "params": {},
+      "file": "plates/front.svg",
+      "format": "svg"
+    },
+    {
+      "id": "along-the-axis",
+      "label": {
+        "en": "Along the axis the two go equally far.",
+        "es-MX": "A lo largo del eje las dos avanzan igual."
+      },
+      "params": {
+        "d": 0
+      },
+      "file": "plates/along-the-axis.svg",
+      "format": "svg"
+    },
+    {
+      "id": "across-the-axis",
+      "label": {
+        "en": "Across the axis the flattened one is most ahead.",
+        "es-MX": "A través del eje la aplanada lleva la mayor ventaja."
+      },
+      "params": {
+        "d": 90
+      },
+      "file": "plates/across-the-axis.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three waves that started from C at one moment. The dashed circle is light in air. In the crystal the blue sphere serves for the regular refraction and the red spheroid for the irregular. They touch at the two ends of the axis BS and nowhere else; across the axis the red one is ahead by an eighth. Light in air goes 1.68 times as far as the sphere, close to the 5 to 3 that he had measured.",
+      "es-MX": "Tres ondas que salieron de C en un mismo momento. El círculo punteado es la luz en el aire. En el cristal, la esfera azul sirve para la refracción regular y el esferoide rojo para la irregular. Se tocan en los dos extremos del eje BS y en ningún otro lugar; a través del eje la roja va adelante por un octavo. En el aire la luz recorre 1.68 veces lo que la esfera, cerca del 5 a 3 que él había medido."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

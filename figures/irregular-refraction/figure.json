@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "irregular-refraction",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/330",
+  "minHeightPx": 446,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "i": {
+      "type": "number",
+      "min": -70,
+      "max": 70,
+      "default": 50,
+      "step": 0.3333333333333333
+    }
+  },
+  "plates": [
+    {
+      "id": "from-the-left",
+      "label": {
+        "en": "A ray at 50 degrees.",
+        "es-MX": "Un rayo a 50 grados."
+      },
+      "params": {},
+      "file": "plates/from-the-left.svg",
+      "format": "svg"
+    },
+    {
+      "id": "straight-through",
+      "label": {
+        "en": "The ray that goes straight on.",
+        "es-MX": "El rayo que sigue derecho."
+      },
+      "params": {
+        "i": -16.666666666666668
+      },
+      "file": "plates/straight-through.svg",
+      "format": "svg"
+    },
+    {
+      "id": "square",
+      "label": {
+        "en": "A ray square to the face.",
+        "es-MX": "Un rayo perpendicular a la cara."
+      },
+      "params": {
+        "i": 0
+      },
+      "file": "plates/square.svg",
+      "format": "svg"
+    },
+    {
+      "id": "other-side",
+      "label": {
+        "en": "A ray from the other side.",
+        "es-MX": "Un rayo del otro lado."
+      },
+      "params": {
+        "i": -55
+      },
+      "file": "plates/other-side.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The ray RC falls on the face. Square to it he draws CO, and fits across the corner a line OK as long as N, the way that light makes in air while the flattened wave GM grows in the crystal. As CK is to CG, so is CG to CD. From D a line parallel to CM meets the wave at I, and CI is the irregular ray. The line KI touches the wave there: it is the new wave front.",
+      "es-MX": "El rayo RC cae sobre la cara. Perpendicular a él traza CO, y ajusta en la esquina una línea OK tan larga como N, el camino de la luz en el aire mientras la onda aplanada GM crece en el cristal. Como CK es a CG, así es CG a CD. Desde D, una paralela a CM corta la onda en I, y CI es el rayo irregular. La línea KI toca allí la onda: es el nuevo frente."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

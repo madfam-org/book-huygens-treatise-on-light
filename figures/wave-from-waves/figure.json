@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "wave-from-waves",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/296",
+  "minHeightPx": 458,
+  "maxPayloadKb": 128,
+  "parameters": {
+    "n": {
+      "type": "number",
+      "min": 3,
+      "max": 61,
+      "default": 9,
+      "step": 2
+    },
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "nine",
+      "label": {
+        "en": "Nine particles, and the wave that their waves touch.",
+        "es-MX": "Nueve partículas, y la onda que tocan sus ondas."
+      },
+      "params": {},
+      "file": "plates/nine.svg",
+      "format": "svg"
+    },
+    {
+      "id": "three",
+      "label": {
+        "en": "Three particles.",
+        "es-MX": "Tres partículas."
+      },
+      "params": {
+        "n": 3
+      },
+      "file": "plates/three.svg",
+      "format": "svg"
+    },
+    {
+      "id": "sixty-one",
+      "label": {
+        "en": "Sixty-one: the small waves run together.",
+        "es-MX": "Sesenta y una: las ondas pequeñas se juntan."
+      },
+      "params": {
+        "n": 61
+      },
+      "file": "plates/sixty-one.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-moment-after",
+      "label": {
+        "en": "A moment after the first wave.",
+        "es-MX": "Un momento después de la primera onda."
+      },
+      "params": {
+        "n": 21,
+        "t": 25
+      },
+      "file": "plates/a-moment-after.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "His figure of page 19 of the print. A wave spreads from A. Each particle that it has reached makes a small wave of its own, and all of them touch one larger circle about A: the next position of the wave. Each touches it only at the point that lies straight away from A. With three particles there are gaps; with sixty the small waves run together in one line.",
+      "es-MX": "Su figura de la página 19 del impreso. Una onda se extiende desde A. Cada partícula a la que ha llegado hace una pequeña onda propia, y todas tocan un círculo mayor alrededor de A: la posición siguiente de la onda. Cada una lo toca sólo en el punto que está en línea recta desde A. Con tres partículas hay huecos; con sesenta las ondas pequeñas se juntan en una sola línea."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

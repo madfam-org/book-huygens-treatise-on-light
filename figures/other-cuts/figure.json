@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "other-cuts",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/330",
+  "minHeightPx": 446,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "b": {
+      "type": "number",
+      "min": 0,
+      "max": 180,
+      "default": 90,
+      "step": 0.3333333333333333
+    }
+  },
+  "plates": [
+    {
+      "id": "square-to-the-axis",
+      "label": {
+        "en": "Cut square to the axis: nothing is turned aside.",
+        "es-MX": "Corte perpendicular al eje: nada se desvía."
+      },
+      "params": {},
+      "file": "plates/square-to-the-axis.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-natural-face",
+      "label": {
+        "en": "The natural face.",
+        "es-MX": "La cara natural."
+      },
+      "params": {
+        "b": 45.333333333333336
+      },
+      "file": "plates/the-natural-face.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-cut-nn",
+      "label": {
+        "en": "His cut NN: the same, to the other side.",
+        "es-MX": "Su corte NN: lo mismo, hacia el otro lado."
+      },
+      "params": {
+        "b": 134.66666666666666
+      },
+      "file": "plates/the-cut-nn.svg",
+      "format": "svg"
+    },
+    {
+      "id": "along-the-axis",
+      "label": {
+        "en": "Cut along the axis.",
+        "es-MX": "Corte a lo largo del eje."
+      },
+      "params": {
+        "b": 0
+      },
+      "file": "plates/along-the-axis.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The spheroid stays as it is in the crystal; the cut decides how the ray meets it. Above, a square ray falls on a face that makes the chosen angle with the axis. Below, how far it is turned aside for every angle. The natural face, at 45 degrees 20 minutes, gives 6 degrees 40 minutes, and so does a cut that leans as much on the other side. Square to the axis and along it the ray goes straight on. He cut the crystal and found it so.",
+      "es-MX": "El esferoide queda fijo en el cristal; el corte decide cómo lo encuentra el rayo. Arriba, un rayo cae perpendicular sobre una cara que forma con el eje el ángulo elegido. Abajo, cuánto se desvía para cada ángulo. La cara natural, a 45 grados 20 minutos, da 6 grados 40 minutos, y lo mismo un corte igual de inclinado hacia el otro lado. Perpendicular al eje o a lo largo de él, el rayo sigue derecho. Cortó el cristal y así lo halló."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

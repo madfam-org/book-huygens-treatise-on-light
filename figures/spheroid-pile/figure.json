@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "spheroid-pile",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/330",
+  "minHeightPx": 492,
+  "maxPayloadKb": 144,
+  "parameters": {
+    "n": {
+      "type": "number",
+      "min": 1,
+      "max": 14,
+      "default": 8,
+      "step": 0.01
+    },
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 120,
+      "default": 22,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "his-spheroids",
+      "label": {
+        "en": "Flattened as 1 to the root of 8.",
+        "es-MX": "Aplanadas como 1 a la raíz de 8."
+      },
+      "params": {},
+      "file": "plates/his-spheroids.svg",
+      "format": "svg"
+    },
+    {
+      "id": "balls",
+      "label": {
+        "en": "Round balls.",
+        "es-MX": "Bolas redondas."
+      },
+      "params": {
+        "n": 1
+      },
+      "file": "plates/balls.svg",
+      "format": "svg"
+    },
+    {
+      "id": "as-measured",
+      "label": {
+        "en": "The flattening that gives the angle he measured.",
+        "es-MX": "El aplanamiento que da el ángulo que midió."
+      },
+      "params": {
+        "n": 8.19,
+        "turn": 40
+      },
+      "file": "plates/as-measured.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A pyramid of twenty small flattened balls, each resting on three others. Its corner D, like the blunt corner of the crystal, is made of three equal angles. With round balls they are 60 degrees; the flatter the balls, the blunter the corner. With the short diameter to the long one as 1 to the square root of 8, as he says, the angles are 101 degrees 32 minutes, a third of a degree from those of the crystal.",
+      "es-MX": "Una pirámide de veinte pequeñas bolas aplanadas, cada una apoyada en tres. Su esquina D, como la esquina obtusa del cristal, está hecha de tres ángulos iguales. Con bolas redondas son de 60 grados; cuanto más aplanadas, más obtusa la esquina. Si el diámetro corto es al largo como 1 a la raíz cuadrada de 8, como él dice, los ángulos son de 101 grados 32 minutos, a un tercio de grado de los del cristal."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

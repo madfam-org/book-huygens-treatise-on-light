@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "leaning-waves",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/300",
+  "minHeightPx": 508,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "t": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 90,
+      "step": 1
+    },
+    "more": {
+      "type": "number",
+      "min": 1,
+      "max": 3,
+      "default": 1,
+      "step": 0.1
+    },
+    "form": {
+      "type": "enum",
+      "values": [
+        "flat",
+        "round"
+      ],
+      "default": "flat"
+    }
+  },
+  "plates": [
+    {
+      "id": "touching",
+      "label": {
+        "en": "Flattened waves: the ray goes aside.",
+        "es-MX": "Ondas aplanadas: el rayo se desvía."
+      },
+      "params": {},
+      "file": "plates/touching.svg",
+      "format": "svg"
+    },
+    {
+      "id": "stronger",
+      "label": {
+        "en": "The same, flattened three times as much.",
+        "es-MX": "Lo mismo, con triple aplanamiento."
+      },
+      "params": {
+        "more": 3
+      },
+      "file": "plates/stronger.svg",
+      "format": "svg"
+    },
+    {
+      "id": "round-waves",
+      "label": {
+        "en": "Round waves: the ray goes straight down.",
+        "es-MX": "Ondas redondas: el rayo baja derecho."
+      },
+      "params": {
+        "form": "round"
+      },
+      "file": "plates/round-waves.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A wave comes down square to the crystal and touches the whole piece AB at one moment. From every point a flattened small wave goes in, with its short axis aslant. The line NQ that touches them all is level, like the first wave, but it touches each of them to one side of the lowest place that a round wave would have. So the wave slides aside while it goes down, and the ray leans by 6 degrees 40 minutes.",
+      "es-MX": "Una onda baja perpendicular al cristal y toca todo el trozo AB en un mismo momento. De cada punto entra una pequeña onda aplanada, con su eje corto inclinado. La línea NQ que las toca todas está a nivel, como la primera onda, pero toca a cada una a un lado del punto más bajo que tendría una onda redonda. Por eso la onda se corre de lado mientras baja, y el rayo se inclina 6 grados 40 minutos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

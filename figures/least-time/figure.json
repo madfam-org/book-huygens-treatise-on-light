@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "least-time",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/372",
+  "minHeightPx": 489,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "v": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 50,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-true-way",
+      "label": {
+        "en": "The way of the light, through B.",
+        "es-MX": "El camino de la luz, por B."
+      },
+      "params": {},
+      "file": "plates/the-true-way.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-straight-line",
+      "label": {
+        "en": "Almost the straight line: shorter, and slower.",
+        "es-MX": "Casi la línea recta: más corta y más lenta."
+      },
+      "params": {
+        "v": 27
+      },
+      "file": "plates/the-straight-line.svg",
+      "format": "svg"
+    },
+    {
+      "id": "too-long-in-air",
+      "label": {
+        "en": "Far beyond B: more way in the air than it is worth.",
+        "es-MX": "Mucho más allá de B: demasiado camino por el aire."
+      },
+      "params": {
+        "v": 92
+      },
+      "file": "plates/too-long-in-air.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A is in the air and C in the glass, where light goes two thirds as fast. The red way through B obeys the law of sines. The blue way goes through another point F of the surface. Below stands the time for every place where the way may enter: it is least at B. The straight line from A to C is shorter, but too much of it lies in the glass.",
+      "es-MX": "A está en el aire y C en el vidrio, donde la luz va a dos tercios de la velocidad. El camino rojo, por B, cumple la ley de los senos. El azul pasa por otro punto F de la superficie. Abajo está el tiempo para cada lugar de entrada: es mínimo en B. La línea recta de A a C es más corta, pero demasiada parte de ella va por el vidrio."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

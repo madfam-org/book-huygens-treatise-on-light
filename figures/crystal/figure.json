@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "crystal",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "440/330",
+  "minHeightPx": 538,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 360,
+      "default": 118,
+      "step": 1
+    },
+    "two": {
+      "type": "number",
+      "min": 92,
+      "max": 118,
+      "default": 105,
+      "step": 0.5
+    },
+    "see": {
+      "type": "enum",
+      "values": [
+        "corner",
+        "section"
+      ],
+      "default": "corner"
+    }
+  },
+  "plates": [
+    {
+      "id": "the-rhomb",
+      "label": {
+        "en": "The blunt corner C, and the axis.",
+        "es-MX": "La esquina obtusa C, y el eje."
+      },
+      "params": {},
+      "file": "plates/the-rhomb.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-principal-section",
+      "label": {
+        "en": "The principal section.",
+        "es-MX": "La sección principal."
+      },
+      "params": {
+        "see": "section",
+        "turn": 20
+      },
+      "file": "plates/the-principal-section.svg",
+      "format": "svg"
+    },
+    {
+      "id": "from-behind",
+      "label": {
+        "en": "From another side.",
+        "es-MX": "Desde otro lado."
+      },
+      "params": {
+        "turn": 250
+      },
+      "file": "plates/from-behind.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A slanting block with six equal rhombs for faces. At two opposite corners three blunt angles meet; C is one of them. From the angle between two faces, 105 degrees, all the others are computed: 101 degrees 52 minutes in the faces, and 45 degrees 20 minutes between a face and the axis CS, the line that leans alike to the three edges at C. The principal section is the plane GCFH, through the axis and square to a face.",
+      "es-MX": "Un bloque inclinado cuyas seis caras son rombos iguales. En dos esquinas opuestas se juntan tres ángulos obtusos; C es una. Del ángulo entre dos caras, 105 grados, se calculan los demás: 101 grados 52 minutos en las caras, y 45 grados 20 minutos entre una cara y el eje CS, la línea que se inclina igual hacia las tres aristas de C. La sección principal es el plano GCFH, que pasa por el eje y es perpendicular a una cara."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
